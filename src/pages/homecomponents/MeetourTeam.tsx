@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Linkedin } from 'lucide-react';
 
 const teamMembers = [
   {
@@ -7,7 +8,7 @@ const teamMembers = [
     role: 'CEO',
     image: '/ceo.png',
     social: {
-      linkedin: '#',
+      linkedin: 'https://www.linkedin.com/in/christopher-eckert-bb0a784/',
       twitter: '#',
       instagram: '#'
     },
@@ -23,7 +24,7 @@ const teamMembers = [
     role: 'CTO',
     image: '/cto.png',
     social: {
-      linkedin: '#',
+      linkedin: 'https://www.linkedin.com/in/shalin-james-anto-84425b2a/',
       twitter: '#',
       instagram: '#'
     },
@@ -39,7 +40,7 @@ const teamMembers = [
     role: 'CIO',
     image: '/cio.png',
     social: {
-      linkedin: '#',
+      linkedin: 'https://www.linkedin.com/in/pradeep-p-s/',
       twitter: '#',
       instagram: '#'
     },
@@ -54,7 +55,7 @@ const teamMembers = [
     role: 'Advisor',
     image: '/lovable-uploads/88f92526-efa6-4fa8-b737-7e0b4ac79f14.png',
     social: {
-      linkedin: '#',
+      linkedin: 'https://www.linkedin.com/in/philipreinckens/',
       twitter: '#',
       instagram: '#'
     },
@@ -97,6 +98,15 @@ const MeetourTeam: React.FC = () => {
                 <p className="text-gray-600 text-sm leading-relaxed">
                   {member.Description}
                 </p>
+                <a 
+                  href={member.social.linkedin} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 hover:bg-blue-600 text-blue-600 hover:text-white transition-all duration-300"
+                  aria-label={`${member.name} LinkedIn profile`}
+                >
+                  <Linkedin size={20} />
+                </a>
                 {member.companies && (
                   <div className="mt-4">
                     <p className="text-xs text-gray-500 mb-2">Experience at:</p>

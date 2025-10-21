@@ -1,13 +1,9 @@
 import React from 'react';
 import { ArrowRight, TrendingUp, Users, Clock } from 'lucide-react';
-
 const InvestmentSection: React.FC = () => {
-  return (
-    <section className="py-24 bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 relative overflow-hidden">
+  return <section className="py-24 bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 relative overflow-hidden">
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-50">
-        <div className="absolute inset-0 bg-gradient-to-br from-transparent via-blue-500/10 to-purple-500/10"></div>
-      </div>
+      
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
@@ -34,17 +30,9 @@ const InvestmentSection: React.FC = () => {
           <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
             <div className="flex items-center gap-6 flex-1">
               <div className="flex items-center gap-4">
-                <img 
-                  src="/logo-transparent.png" 
-                  alt="Pliyt Logo" 
-                  className="w-16 h-16 object-contain rounded-xl"
-                />
+                <img src="/logo-transparent.png" alt="Pliyt Logo" className="w-16 h-16 object-contain rounded-xl" />
                 <span className="text-4xl text-white/60">×</span>
-                <img 
-                  src="/microventures-logo.png" 
-                  alt="MicroVentures Logo" 
-                  className="h-12 object-contain"
-                />
+                <img src="/microventures-logo.png" alt="MicroVentures Logo" className="h-12 object-contain" />
               </div>
             </div>
             
@@ -101,12 +89,7 @@ const InvestmentSection: React.FC = () => {
             Don't let this wave pass you by—history rewards the bold.
           </p>
           
-          <a 
-            href="https://invest.microventures.com/offerings/pliyt"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold text-lg rounded-2xl shadow-2xl hover:shadow-blue-500/25 transition-all duration-300 transform hover:scale-105"
-          >
+          <a href="https://invest.microventures.com/offerings/pliyt" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold text-lg rounded-2xl shadow-2xl hover:shadow-blue-500/25 transition-all duration-300 transform hover:scale-105">
             <span>Invest in Pliyt Today</span>
             <ArrowRight className="w-6 h-6" />
           </a>
@@ -116,8 +99,6 @@ const InvestmentSection: React.FC = () => {
           </p>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default InvestmentSection;

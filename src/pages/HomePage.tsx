@@ -1,4 +1,3 @@
-
 import Rethink from "./homecomponents/Rethink";
 import Autonomous from "./homecomponents/Atuutonomous";
 import YourPod from "./homecomponents/Yourpod";
@@ -9,25 +8,21 @@ import ContactUs from "./homecomponents/ContactUs";
 import Hero from "./homecomponents/Hero";
 import Firsttoknow from "./homecomponents/Firsttoknow";
 import InvestmentSection from "./homecomponents/InvestmentSection";
-
 const HomePage = () => {
-  return (
-    <div className="page-transition">
+  return <div className="page-transition">
       <Hero />
 
       {/* Rethink Section */}
       <Rethink />
       <Autonomous />
-      <InvestmentSection />
+      
       <YourPod />
       <TheTimeIsRight />
       <OurTeamHeader />
-      <MeetourTeam/>
+      <MeetourTeam />
       <Firsttoknow />
-      <ContactUs/>  
+      <ContactUs />  
 
-    </div>
-  );
+    </div>;
 };
-
 export default HomePage;
